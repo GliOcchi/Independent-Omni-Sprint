@@ -1,0 +1,10 @@
+{
+  "name": "IndependentOmniSprint",
+  "version_number": "0.2.5",
+  "website_url": "",
+  "description": "Standalone omnidirectional sprint and skill-aware autorun. Automatic, Toggle, Hold and Vanilla modes, per-survivor options, recovery delay and optional Risk Of Options menu. Replaces separate auto-sprint controllers.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2100"
+  ],
+  "author": "Local"
+}
